@@ -1,0 +1,14 @@
+[package]
+name = "my_project"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "main_1"
+path = "src/bin/main_1.rs"
+
+[[bin]]
+name = "main_2"
+path = "src/bin/main_2.rs"
